@@ -1,0 +1,54 @@
+body {
+    font-family: Georgia, serif;
+    margin: 0;
+    background-color: #7da9ec;
+    color: black;
+}
+
+header {
+    text-align: center;
+    padding: 30px;
+    background: white;
+    border-bottom: 3px solid #007BFF;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 40px;
+    font-style: italic;
+}
+
+.role {
+    color: #007BFF;
+    font-size: 18px;
+    margin: 5px 0;
+}
+
+.contact {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #333;
+}
+
+details {
+    margin: 20px;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    border-left: 5px solid #007BFF;
+}
+
+summary {
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+summary::after {
+    content: " ▼";
+    color: #007BFF;
+}
+
+details[open] summary::after {
+    content: " ▲";
+}
